@@ -1,3 +1,8 @@
+> **Companion Code for [*Mobile Computational Photography: From Sensors to AI-Native Imaging*](https://www.amazon.com/Mobile-Computational-Photography-Jianfeng-Ren/dp/9819595215)** (Jianfeng Ren & Junwei Han, Springer, Jan 2027 · ISBN `978-981-95-9521-1` · **$64.99 on Amazon**)  
+> **Chapter 7 — Auto White Balance System Implementation** · Browse all 10 modules, visual demos, and the full 26-chapter TOC in the [**Main Companion Repository**](https://github.com/JeffRen1977/mobile_computational_photograph).
+
+---
+
 # Auto White Balance System
 
 A comprehensive implementation of Auto White Balance (AWB) for computational photography, designed for educational purposes and production use.
